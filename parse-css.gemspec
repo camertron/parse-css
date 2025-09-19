@@ -14,5 +14,5 @@ Gem::Specification.new do |s|
 
   s.add_dependency "mini_racer", "~> 0.19"
 
-  s.files = Dir["{lib,test}/**/*", "Gemfile", "LICENSE", "CHANGELOG.md", "README.md", "Rakefile", "parse-css.gemspec"]
+  s.files = Dir["{lib,test,vendor}/**/*", "Gemfile", "LICENSE", "CHANGELOG.md", "README.md", "Rakefile", "parse-css.gemspec"]
 end
