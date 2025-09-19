@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    parse-css (1.0.0)
+    parse-css (1.0.1)
       mini_racer (~> 0.19)
 
 GEM
